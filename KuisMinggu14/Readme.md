@@ -11,7 +11,7 @@
 
 ## 1. Pilihan Konsep & PRD
 
-Soal memperbolehkan konsep lain asalkan tetap memenuhi syarat tiket, dengan syarat membuat PRD baru. Tiga opsi dibandingkan, dan rinciannya ada di **[PRD/PRD_TIKETIN_v2.md](PRD/PRD_TIKETIN_v2.md) §0**:
+Soal memperbolehkan konsep lain asalkan tetap memenuhi syarat tiket, dengan syarat membuat PRD baru. Tiga opsi dibandingkan, dan rinciannya ada di **[PRD/PRD_TIKETIN_v2.md](PRD/PRD_TIKETIN_v2.md)**:
 
 | Opsi | Penilaian |
 |---|---|
